@@ -255,5 +255,5 @@ if ("hola") {
 
 <hr>
 
-|  [⬅️Operaciones con numeros](Operaciones-con-numeros)| [Operador Ternario ➡️](Operador-Ternario) |
+|  [⬅️Operaciones con numeros](Operaciones-con-numeros)| [Operador Ternario ➡️](Operador_Ternario) |
 |------------------|---------------------------|
