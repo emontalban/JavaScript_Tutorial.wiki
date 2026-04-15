@@ -95,5 +95,5 @@ JavaScript tiene varios tipos de datos básicos que permiten representar diferen
 
 <hr>
 
-|  [⬅️Introduccion](Introduccion) | [Funciones String➡️](Funciones_string) |
+|  [⬅️Introduccion](Introduccion) | [Funciones String➡️](Funciones-string) |
 |------------------|---------------------------|

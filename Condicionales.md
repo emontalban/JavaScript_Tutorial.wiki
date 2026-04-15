@@ -1,5 +1,3 @@
-# Condicionales
-
 Los condicionales son estructuras de control que permiten tomar decisiones en un programa según si se cumple o no una determinada condición. Son fundamentales porque permiten que el programa no  haga siempre lo mismo , sino que pueda reaccionar a diferentes situaciones.&#x20;
 
 Sirven para:
@@ -257,5 +255,5 @@ if ("hola") {
 
 <hr>
 
-|  [⬅️Operaciones con numeros](Operaciones_con_numeros)| [Operador Ternario ➡️](Operador_Ternario) |
+|  [⬅️Operaciones con numeros](Operaciones-con-numeros)| [Operador Ternario ➡️](Operador-Ternario) |
 |------------------|---------------------------|

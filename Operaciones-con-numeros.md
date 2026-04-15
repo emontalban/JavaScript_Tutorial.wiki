@@ -1,4 +1,4 @@
-# Operaciones con Numeros
+
 ## Operadores aritméticos
 1. Operadores aritméticos básicos
 Son los de toda la vida:

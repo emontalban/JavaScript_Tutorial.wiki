@@ -1,4 +1,3 @@
-# Funciones de String
 
 JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de texto. Depende de lo que necesites hacer en ese momento.
 
@@ -192,5 +191,5 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
 ![Funciones de String](assets/Funciones_String(1).png)
 <hr>
 
-| [⬅️Tipos de datos](Tipos-de-datos) | [Operaciones con numeros➡️](Operaciones_con_numeros)|
+| [⬅️Tipos de datos](Tipos-de-datos) | [Operaciones con numeros➡️](Operaciones-con-numeros)|
 |------------------|---------------------------|

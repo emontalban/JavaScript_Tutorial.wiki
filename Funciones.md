@@ -202,5 +202,5 @@ function saludo() {
 ![Parametros y argumentos de una funcion](assets/Argumentos%20y%20parametros.png)
 <hr>
 
-|  [⬅️Operador Ternario](Operador_Ternario)| [Declaracion de Funcion Vs Expresion de Funcion➡️](Declaracion_Vs_Expresion) |) |
+|  [⬅️Operador Ternario](Operador-Ternario)| [Declaracion de Funcion Vs Expresion de Funcion➡️](Declaracion-Vs-Expresion) |
 |------------------|---------------------------| 

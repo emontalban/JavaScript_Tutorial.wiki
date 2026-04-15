@@ -2,12 +2,12 @@
 ----
 - [Introduccion](Introduccion)
 - [Tipos de Datos](Tipos-de-datos)
-- [Funciones String](Funciones_string)
-- [Operaciones con numeros](Operaciones_con_numeros)
+- [Funciones String](Funciones-string)
+- [Operaciones con numeros](Operaciones-con-numeros)
 - [Condicionales](Condicionales)
-- [Operador Ternario](Operador_Ternario)
+- [Operador Ternario](Operador-Ternario)
 - [Funciones](Funciones)
-- [Declaracion de Funcion Vs Expresion de Funcion](Declaracion_Vs_Expresion)
+- [Declaracion de Funcion Vs Expresion de Funcion](Declaracion-Vs-Expresion)
 
 - [Tipos de Bucles](Tipos-de-Bucles)
 - [Variables](Variables)
