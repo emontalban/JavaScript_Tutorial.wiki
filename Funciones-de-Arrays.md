@@ -147,5 +147,10 @@ let posicion = arr.indexOf("Go");
 
 console.log(posicion); // -1
 ```
+<hr>
+
+![Funciones de Arrays](assets/Funciones_array.png)
+<hr>
+
 |  [⬅️ This](This) | [Tipos de Bucles ➡️](Tipos-de-Bucles) |
 |------------------|---------------------------|

@@ -1,1 +1,83 @@
-Welcome to the JavaScript_Tutorial wiki!
+Tutorial de JavaScript: fundamentos y conceptos esenciales para empezar a programar.
+## 📑 Índice
+<hr>
+
+1. Fundamentos / contexto general   
+Se usa para contenido introductorio o conceptual amplio.
+
+- 📘 [Introducción](Introduccion)
+
+<hr>
+
+2. Datos y manipulación de valores   
+Aquí diferencias por tipo de dato:
+
+- 🔢 [Tipos de Datos](Tipos-de-datos)
+- 🔤 [Funciones String](Funciones-string)
+- 🧮 [Operaciones con números](Operaciones-con-numeros)
+- 🧮 [Variables](Variables)
+
+<hr>
+
+3. Control de flujo      
+Todo lo que altera la ejecución del programa:
+
+- 🔀 [Condicionales](Condicionales)
+- ⚖️ [Operador Ternario](Operador-Ternario)
+- 🔁 [Tipos de Bucles](Tipos-de-Bucles)
+<hr>
+
+4. Funciones y lógica      
+Todo lo relacionado con encapsulación de lógica:
+
+- 🧩 [Funciones](Funciones)
+- ⚙️ [Declaración vs Expresión](Declaracion-Vs-Expresion)
+- ➡️ [Funciones flecha](Funciones-flecha)
+- 🎯 [This](This)
+<hr>
+
+5. Estructuras complejas y arrays    
+Colecciones y operaciones sobre ellas:
+
+- 📦 [Funciones de Arrays](Funciones-de-Arrays)
+<hr>
+
+6. Sintaxis moderna / ES6+    
+Características del lenguaje más avanzadas o sintácticas:
+
+- 🧱 [Desestructuración](Desestructuracion-de-Variables)
+- 📤 [Operadores de extensión](Operadores-de-Extension)
+
+<hr>
+
+7. Paradigmas de programación    
+Conceptos de más alto nivel:
+
+- 🧠 [POO](Progamacion-Orientada-a-objetos)
+<hr>
+
+8. Asincronía    
+Tiempo, promesas, ejecución diferida:
+
+- ⏳ [Promesas](Promesas)
+- ⏱️ [Async y Await](Async-Await)
+<hr>
+
+9. Entorno / interacción con el navegador    
+
+- 🌐 [DOM](Elementos-del-DOM)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
