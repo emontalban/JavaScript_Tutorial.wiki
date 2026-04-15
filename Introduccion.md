@@ -1,6 +1,4 @@
 
-# Introduccion
-
 JavaScript no es solo un lenguaje de programación; es obtener la llave maestra de la web moderna. A diferencia de Java, que se enfoca principalmente en servidores, JavaScript es el lenguaje nativo de la web y fundamental para la interactividad en internet. Cuando una página se mueve, se actualiza sola o  permite jugar en el navegador, la respuesta es casi siempre JavaScript (JS).
 
 JavaScript es el único lenguaje de programación que se ejecuta de forma nativa en todos los navegadores web (Chrome, Safari, Firefox). Sin él, Internet sería una serie de documentos estáticos.
@@ -31,5 +29,5 @@ También tiene algunas desventajas:
 ![Introduccion en JavaScript](assets/javaScript.png)
 <hr>
 
-| ⬅️ [Inicio](Home) | [Tipos de datos ➡️](Tipos_de_datos) |
+| ⬅️ [Inicio](Home) | [Tipos de datos ➡️](Tipos-de-datos) |
 |------------------|---------------------------|

@@ -1,4 +1,3 @@
-# Tipos de datos
 
 JavaScript tiene varios tipos de datos básicos que permiten representar diferentes tipos de información.
 

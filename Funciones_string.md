@@ -192,5 +192,5 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
 ![Funciones de String](assets/Funciones_String(1).png)
 <hr>
 
-| [⬅️Tipos de datos](Tipos_de_datos) | [Operaciones con numeros➡️](Operaciones_con_numeros)|
+| [⬅️Tipos de datos](Tipos-de-datos) | [Operaciones con numeros➡️](Operaciones_con_numeros)|
 |------------------|---------------------------|

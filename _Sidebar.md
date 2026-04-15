@@ -1,7 +1,7 @@
 [📚 JavaScript](Home)
 ----
 - [Introduccion](Introduccion)
-- [Tipos de Datos](Tipos_de_datos)
+- [Tipos de Datos](Tipos-de-datos)
 - [Funciones String](Funciones_string)
 - [Operaciones con numeros](Operaciones_con_numeros)
 - [Condicionales](Condicionales)
