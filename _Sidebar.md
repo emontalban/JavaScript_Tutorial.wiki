@@ -18,4 +18,6 @@
 - [Progamacion Orientada a objetos](Progamacion-Orientada-a-objetos)
 - [Promesas](Promesas)
 - [Async y Await](Async-Await)
+- [Metodo Bind](Metodo-Bind)
 - [Elementos del DOM](Elementos-del-DOM)
+- [Que es un JSON](Que-es-un-JSON)

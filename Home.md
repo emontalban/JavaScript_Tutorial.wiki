@@ -16,6 +16,7 @@ Aquí diferencias por tipo de dato:
 - 🔤 [Funciones String](Funciones-string)
 - 🧮 [Operaciones con números](Operaciones-con-numeros)
 - 🧮 [Variables](Variables)
+- 🧾 [Que es un JSON](Que-es-un-JSON)
 
 <hr>
 
@@ -34,6 +35,7 @@ Todo lo relacionado con encapsulación de lógica:
 - ⚙️ [Declaración vs Expresión](Declaracion-Vs-Expresion)
 - ➡️ [Funciones flecha](Funciones-flecha)
 - 🎯 [This](This)
+- 🔗 [Metodo Bind](Metodo-Bind)
 <hr>
 
 5. Estructuras complejas y arrays    

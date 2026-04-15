@@ -220,5 +220,5 @@ Esto es incluso más genérico (sin depender de clase)
 ![Acceder al DOM](assets/DOM/DOM%20(1).png)
 <hr>
 
-|  [⬅️Async y Await](Async-Await)| 
-|------------------|
+|  [⬅️Async y Await](Async-Await)| [Que es un JSON ➡️](Que-es-un-JSON)
+|------------------|------------------|
