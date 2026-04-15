@@ -8,7 +8,8 @@
 - [Operador Ternario](Operador-Ternario)
 - [Funciones](Funciones)
 - [Declaracion de Funcion Vs Expresion de Funcion](Declaracion-Vs-Expresion)
-
+- [This](This)
+- [Funciones de Arrays](Funciones-de-Arrays)
 - [Tipos de Bucles](Tipos-de-Bucles)
 - [Variables](Variables)
 - [Funciones flecha](Funciones-flecha)
