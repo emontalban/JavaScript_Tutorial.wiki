@@ -76,8 +76,8 @@ Tiempo, promesas, ejecución diferida:
 
 11. Debugging y calidad de código
 
-- 🐞 Debugger
-- 🛑 Manejo de errores
+- 🐞 [Debugger](Debugger)
+- 🛑 [Manejo de errores](Manejo-de-errores)
 
 
 
