@@ -4,22 +4,23 @@ Qué hace exactamente
 
 Cuando el intérprete (por ejemplo, el motor de JavaScript en el navegador o en Node.js) encuentra la palabra clave:
 
-debugger;
+`debugger;`
 
 ocurre lo siguiente:
 
 Si tienes abiertas las herramientas de desarrollo (DevTools), la ejecución se pausa inmediatamente.
 Es equivalente a poner un breakpoint manual en esa línea.
 Te permite inspeccionar:
-Variables
-Estado del programa
-Call stack (pila de llamadas)
-Flujo de ejecución paso a paso
+- Variables
+- Estado del programa
+- Call stack (pila de llamadas)
+- Flujo de ejecución paso a paso
 
 Si NO tienes las DevTools abiertas, normalmente no hace nada.
 
 Cómo se usa
 Ejemplo básico
+```javascript
 function suma(a, b) {
   let resultado = a + b;
   debugger;
@@ -27,7 +28,7 @@ function suma(a, b) {
 }
 
 suma(2, 3);
-
+```
 Cuando se ejecuta:
 
 El código llega a debugger;
@@ -50,16 +51,20 @@ Quieres ver cómo cambian variables en tiempo real
 Necesitas entender el flujo exacto del programa
 
 Ejemplo práctico:
-
+```javascript
 let arr = [1, 2, 3];
 
 arr.forEach((num) => {
   debugger;
   console.log(num);
 });
+```
 <br>
+<hr>
+
 
 ![Debugger](assets/Debugger%20(2).png)
+<hr>
 <br>
 Aquí puedes ver en cada iteración qué valor tiene num.
 
