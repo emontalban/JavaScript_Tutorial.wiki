@@ -68,6 +68,16 @@ Tiempo, promesas, ejecución diferida:
 9. Entorno / interacción con el navegador    
 
 - 🌐 [DOM](Elementos-del-DOM)
+<hr>
+
+10. Librerias
+
+- 📔[Libreria Lodash](Libreria-Lodash)
+
+11. Debugging y calidad de código
+
+- 🐞 Debugger
+- 🛑 Manejo de errores
 
 
 

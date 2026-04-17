@@ -203,9 +203,10 @@ class="x1abc123"
 - ¿Por qué funciona?
 
 Porque estás usando el DOM:
-querySelectorAll → selecciona elementos
-forEach → los recorre
-.src → accede al atributo HTML
+- querySelectorAll → selecciona elementos
+- forEach → los recorre
+- .src → accede al atributo HTML 
+
 Versión resumida del script final
 ```javascript
 const images = document.querySelectorAll('img');
@@ -220,5 +221,5 @@ Esto es incluso más genérico (sin depender de clase)
 ![Acceder al DOM](assets/DOM/DOM%20(1).png)
 <hr>
 
-|  [⬅️Async y Await](Async-Await)| [Que es un JSON ➡️](Que-es-un-JSON)
+|  [⬅️Async y Await](Async-Await)| [Que es un JSON ➡️](Que-es-un-JSON) |
 |------------------|------------------|

@@ -210,10 +210,7 @@ demo();
 
 console.log("Esto se ejecuta mientras tanto");
 ```
-<hr>
 
-![Async / Await](assets/async_await.png)
-<hr>
 
 En resumen, async y await permiten escribir código asíncrono basado en promesas de una forma más legible y secuencial, sin cambiar el modelo de ejecución de JavaScript.
 

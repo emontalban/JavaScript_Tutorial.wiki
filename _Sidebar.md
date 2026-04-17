@@ -21,3 +21,6 @@
 - [Metodo Bind](Metodo-Bind)
 - [Elementos del DOM](Elementos-del-DOM)
 - [Que es un JSON](Que-es-un-JSON)
+- [Libreria Lodash](Libreria-Lodash)
+- [Debugger](Debugger)
+- [Manejo de errores](Manejo-de-errores)

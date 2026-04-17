@@ -1,5 +1,4 @@
-**JSON (JavaScript Object Notation)** 
-JSON es un formato de texto utilizado para representar y transportar datos. Aunque su nombre proviene de JavaScript, es un estándar independiente y ampliamente utilizado por prácticamente todos los lenguajes de programación.
+**JSON (JavaScript Object Notation)** es un formato de texto utilizado para representar y transportar datos. Aunque su nombre proviene de JavaScript, es un estándar independiente y ampliamente utilizado por prácticamente todos los lenguajes de programación.
 
 Características  
 - Estructura basada en pares clave-valor
@@ -74,5 +73,5 @@ console.log(data.tags[0]);      // lenguaje
 ![Acceder a un Json](assets/Acceso_a_JSON.png)
 <hr>
 
-|    [⬅️Elementos del DOM ](Elementos-del-DOM)|
-|------------------|
+| [⬅️Elementos del DOM ](Elementos-del-DOM)|[Libreria Lodash ➡️](Libreria-Lodash)
+|------------------|------------------|
