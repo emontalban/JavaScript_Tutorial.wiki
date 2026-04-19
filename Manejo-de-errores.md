@@ -216,5 +216,5 @@ El resultado final es que tu código no depende de cómo falle la API, sino que 
 
 
 
-| [⬅️Debugger](Debugger) |  [ ➡️]() |
+| [⬅️Debugger](Debugger) |  [ Modulos➡️](Modulos) |
 |------------------|---------------------------|

@@ -79,6 +79,10 @@ Tiempo, promesas, ejecución diferida:
 - 🐞 [Debugger](Debugger)
 - 🛑 [Manejo de errores](Manejo-de-errores)
 
+12. Modularización y organización del código
+
+- 📦 [Módulos](Modulos)
+
 
 
 
