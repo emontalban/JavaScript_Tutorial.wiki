@@ -36,7 +36,9 @@ console.log(primero, tercero); // 10, 30
 
 ![Desestructuracion de datos en JavaScript](assets/Desestructuracion/Desestructuracion_js.png)
 <hr>
+
 - Es sumamente util para definir valores predeterminados en caso de que la propiedad o el elemento que se intenta extraer sea `undefined`, evitando asi errores de ejecucion.
+
 ```javascript
 const curso = {
   lenguaje: "JavaScript",
@@ -46,6 +48,7 @@ const curso = {
 const { lenguaje, nivel = "básico" } = curso;
 ```
 - Se utiliza para pasar argumentos a funciones de forma más clara (parámetros de desestructuración), permitiendo que la función reciba un objeto o arreglo y extraiga directamente solo las propiedades que necesita.
+
 ```javaScript
 const lenguaje = {
   nombre: "JavaScript",

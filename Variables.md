@@ -9,12 +9,12 @@ let lenguaje = "JavaScript";
 
 Las variables en JavaScript son : var, let y const.
 
-- **var**: Era la unica forma disponible cuando se creó el lenguaje. Actualmente se considera obsoleta en mucho contextos.Tiene scope de función, no de bloque, lo que significa que ignora estructuras como {} en if o for. Permite redeclaración dentro del mismo ámbitoy sufre hoisting con inicialización en `undefined`.
+- **var**: Era la unica forma disponible cuando se creó el lenguaje. Actualmente se considera obsoleta en mucho contextos.Tiene scope de función, no de bloque, lo que significa que ignora estructuras como {} en if o for. Permite redeclaración dentro del mismo ámbito y sufre hoisting con inicialización en `undefined`.
 ```javaScript
  var lenguaje = "Python";
  var lenguaje = "JavaScript" // Permitido
 ```
-- **let**: Introducida en versiones modernas  para solucionar el problema de diseño de var. es una variable mutable, es decir, su valor puede cambiar durante la ejecución del programa. Tiene alcance de bloque, lo que significa que solo existe dentro del bloque {}.
+- **let**: Introducida en versiones modernas  para solucionar el problema de diseño de var. Es una variable mutable, es decir, su valor puede cambiar durante la ejecución del programa. Tiene alcance de bloque, lo que significa que solo existe dentro del bloque {}.
 No permite redeclaracion en el mismo bloque aunque si reasignacion. Tambien se ve afectado por el hoisting.
 Representa una variable controlada, asilada por bloque y diseñada para evitar accidentes.
 ```javaScript

@@ -7,10 +7,7 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
     Esta función dice si una cadena de texto contiene otra especifica dentro de ella. Devuelve un valor booleano (true o false) dependiendo si la contiene o no. Es Fundamental par validaciones rápidas.
 
 
-
-    - Sintaxis: `texto.includes(termino_a_buscar)`
-
-   
+    - Sintaxis: `texto.includes(termino_a_buscar)`     
 
     ```javascript
     let saludo = "Hola, bienvenido al curso de JavaScript";
@@ -89,8 +86,10 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
 <hr>
 
 4. Para convertir valores a número **Number()**  
+
     Esta función convierte un valor a tipo numérico. Si no se puede convertir correctamente, devuelve NaN. Es útil cuando trabajas con datos que vienen como texto pero necesitas operar con ellos.
-    - Sintaxis:`Number(valor)`
+    - Sintaxis: `Number(valor)`  
+
     ```JavaScript
             let textoNumero = "123";
 
@@ -98,9 +97,11 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
         console.log(Number("123.45"));    // Resultado: 123.45
         console.log(Number("abc"));       // Resultado: NaN
     ```
-5. Para convertir a entero `parseInt()`  
+5. Para convertir a entero `parseInt()` 
+
     Esta función convierte una cadena a un número entero. Ignora los decimales y se detiene cuando encuentra un carácter no válido.
-    - Sintaxis: `parseInt(valor)`  
+    - Sintaxis: `parseInt(valor)` 
+
     ```javaScript
     let numero = "123.45";
 
@@ -113,6 +114,7 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
     Convierte una cadena a número decimal (float). A diferencia de parseInt(), conserva los decimales.
 
     - Sintaxis: `parseFloat(valor)`
+
     ```JavaScript
     let numero = "123.45";
 
@@ -124,7 +126,8 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
 
     Esta propiedad devuelve el número de caracteres que tiene una cadena.
 
-    - Sintaxis: texto.length
+    - Sintaxis: `texto.length`
+
     ```JavaScript
         let saludo = "Hola";
 
@@ -134,7 +137,8 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
 
     Devuelve el carácter que está en una posición concreta del string (empieza en 0).
 
-    - Sintaxis: texto.charAt(posición)
+    - Sintaxis: `texto.charAt(posición)`
+
     ```JavaScript
     let palabra = "JavaScript";
 
@@ -145,7 +149,8 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
 
     Une dos o más strings y devuelve uno nuevo.
 
-    - Sintaxis: texto.concat(otroString)
+    - Sintaxis: `texto.concat(otroString)`
+
     ```JavaScript
     let saludo = "Hola";
     let nombre = "Juan";
@@ -157,6 +162,7 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
     Permiten comprobar si una cadena empieza o termina con un texto específico.
 
     - Sintaxis: `texto.startsWith(substring)`, `texto.endsWith(substring)`
+
     ```JavaScript
     let frase = "JavaScript es genial";
 
@@ -169,6 +175,7 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
     Repite una cadena el número de veces indicado.
 
     - Sintaxis: `texto.repeat(n)`
+
     ```JavaScript
     let palabra = "Hola ";
 
@@ -179,6 +186,7 @@ JavaScript tiene muchas funciones (llamadas métodos) para manipular cadenas de 
     Busca coincidencias en un string usando una expresión regular y devuelve un array con los resultados o null si no encuentra nada.
 
     - Sintaxis: `texto.match(regex)`
+    
     ```JavaScript
     let texto = "Tengo 2 perros y 3 gatos";
 
