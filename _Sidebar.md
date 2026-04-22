@@ -24,3 +24,4 @@
 - [Libreria Lodash](Libreria-Lodash)
 - [Debugger](Debugger)
 - [Manejo de errores](Manejo-de-errores)
+- [Modulos](Modulos)
