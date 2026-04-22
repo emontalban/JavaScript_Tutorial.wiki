@@ -39,123 +39,123 @@ console.log(primero, tercero); // 10, 30
 
 - Es sumamente util para definir valores predeterminados en caso de que la propiedad o el elemento que se intenta extraer sea `undefined`, evitando asi errores de ejecucion.
 
-```javascript
-const curso = {
-  lenguaje: "JavaScript",
-  nivel: "intermedio"
-};
+  ```javascript
+  const curso = {
+    lenguaje: "JavaScript",
+    nivel: "intermedio"
+  };
 
-const { lenguaje, nivel = "básico" } = curso;
-```
+  const { lenguaje, nivel = "básico" } = curso;
+  ```
 - Se utiliza para pasar argumentos a funciones de forma más clara (parámetros de desestructuración), permitiendo que la función reciba un objeto o arreglo y extraiga directamente solo las propiedades que necesita.
 
-```javaScript
-const lenguaje = {
-  nombre: "JavaScript",
-  fecha: 1995
-};
+  ```javaScript
+  const lenguaje = {
+    nombre: "JavaScript",
+    fecha: 1995
+  };
 
-function mostrar({ nombre, fecha }) {
-    // desestructuración en los parámetros
-  console.log(nombre, fecha);
-}
+  function mostrar({ nombre, fecha }) {
+      // desestructuración en los parámetros
+    console.log(nombre, fecha);
+  }
 
-mostrar(lenguaje);
-```
+  mostrar(lenguaje);
+  ```
 
 - Permite intercambiar los valores de dos o más variables en una sola línea de código, sin necesidad de utilizar una variable temporal.
 
-En este caso no se utiliza la desestructuración para extraer valores, sino para reasignar valores a variables ya existentes.
-```JavaScript
-let a = 1;
-let b = 2;
+  En este caso no se utiliza la desestructuración para extraer valores, sino para reasignar valores a variables ya existentes.
+  ```JavaScript
+  let a = 1;
+  let b = 2;
 
-[a, b] = [b, a];
+  [a, b] = [b, a];
 
-console.log(a, b); // 2, 1
-```
+  console.log(a, b); // 2, 1
+  ```
 - Mediante el operador rest (...), es posible extraer algunos valores específicos y agrupar el resto de los elementos del arreglo u objeto en una nueva variable.  
-```Javascript
-const numeros = [1, 2, 3, 4];
+  ```Javascript
+  const numeros = [1, 2, 3, 4];
 
-const [primero, ...resto] = numeros;
-// primero = 1
-// resto = [2, 3, 4]
-```
-```Javascript
-const lenguaje = {
-  nombre: "JavaScript",
-  fecha: 1995,
-  creador: "Brendan Eich"
-};
+  const [primero, ...resto] = numeros;
+  // primero = 1
+  // resto = [2, 3, 4]
+  ```
+  ```Javascript
+  const lenguaje = {
+    nombre: "JavaScript",
+    fecha: 1995,
+    creador: "Brendan Eich"
+  };
 
-const { nombre, ...otrosDatos } = lenguaje;
-```
+  const { nombre, ...otrosDatos } = lenguaje;
+  ```
 
 
 - Facilita la extracción de datos de objetos o arreglos que se encuentran dentro de otros, permitiendo llegar a niveles profundos de anidamiento de forma sencilla.
-```javaScript
-const lenguaje = {
-  datos: {
-    nombre: "JavaScript",
-    fecha: 1995
-  }
-};
+  ```javaScript
+  const lenguaje = {
+    datos: {
+      nombre: "JavaScript",
+      fecha: 1995
+    }
+  };
 
-const { datos: { nombre } } = lenguaje;
+  const { datos: { nombre } } = lenguaje;
 
-console.log(nombre); // JavaScript
-```
+  console.log(nombre); // JavaScript
+  ```
 <hr>
 
 ![Desestructuracion de datos en JavaScript](assets/Desestructuracion/Desestructuracion(1).png)
 <hr>
 
 - La desestructuración anidada asume que todas las propiedades existen; si alguna es `undefined` o `null`, se produce un error al intentar acceder a ella.
-``` javaScript
-function mostrar({ nombre = "Desconocido", fecha } = {}) {
-console.log(nombre, fecha);
-}
+  ``` javaScript
+  function mostrar({ nombre = "Desconocido", fecha } = {}) {
+  console.log(nombre, fecha);
+  }
 
-mostrar(); // Desconocido undefined
-```
+  mostrar(); // Desconocido undefined
+  ```
 
 - También puede aplicarse dentro de estructuras iterativas como `for...of`, permitiendo extraer directamente las propiedades de cada elemento del arreglo. Esto elimina la necesidad de acceder manualmente a cada propiedad en cada iteración, haciendo el código más declarativo y legible.
-```javaScript
-const usuarios = [
-  { nombre: "Ana", edad: 25 },
-  { nombre: "Luis", edad: 30 }
-];
+  ```javaScript
+  const usuarios = [
+    { nombre: "Ana", edad: 25 },
+    { nombre: "Luis", edad: 30 }
+  ];
 
-for (const { nombre, edad } of usuarios) {
-  console.log(nombre, edad);
-}
-```
+  for (const { nombre, edad } of usuarios) {
+    console.log(nombre, edad);
+  }
+  ```
 - En estructuras de datos más complejas, es posible combinar la desestructuración de objetos y arreglos en una sola expresión. Esto permite acceder a datos profundamente anidados de forma directa, sin necesidad de múltiples pasos intermedios.
-```javaScript
-const datos = {
-  usuario: ["Ana", 25]
-};
+  ```javaScript
+  const datos = {
+    usuario: ["Ana", 25]
+  };
 
-const { usuario: [nombre, edad] } = datos;
-```
+  const { usuario: [nombre, edad] } = datos;
+  ```
 
--La desestructuración en objetos anidados asume que todas las propiedades intermedias existen; si alguna es undefined o null, se produce un error en tiempo de ejecución.
-```javaScript
-const objeto = {};
+- La desestructuración en objetos anidados asume que todas las propiedades intermedias existen; si alguna es undefined o null, se produce un error en tiempo de ejecución.
+  ```javaScript
+  const objeto = {};
 
-const { datos: { nombre } } = objeto;
+  const { datos: { nombre } } = objeto;
 
-console.log(nombre); //TypeError: Cannot read properties of undefined
+  console.log(nombre); //TypeError: Cannot read properties of undefined
 
 
-// Solucion:
-const objeto = {};
+  // Solucion:
+  const objeto = {};
 
-const { datos: { nombre } = {} } = objeto;
+  const { datos: { nombre } = {} } = objeto;
 
-console.log(nombre); // undefined ( NO error)
-```
+  console.log(nombre); // undefined ( NO error)
+  ```
 <hr>
 
 ![Desestructuracion de datos en JavaScript](assets/Desestructuracion/Desestructuracion(3).png)
