@@ -40,7 +40,8 @@ Ambas crean funciones, pero se comportan de forma diferente en memoria y en ejec
 
         JavaScript las registra antes de ejecutar el código
         Por eso se pueden llamar antes de su definición
-        Ejemplo de hoisting
+        Ejemplo de hoisting 
+
         ```JavaScript
         saludar("JavaScript");
 

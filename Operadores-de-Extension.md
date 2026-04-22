@@ -9,74 +9,74 @@ Antes de su introducción,se usaban métodos más imperativos y menos legibles
 La sintaxis son simplemente tres puntos seguidos del nombre de la variable: `...myVariable`.  
 Sus usos mas comunes son:
 - Permite crear copias superficiales de arrays y objetos de forma sencilla.
-```javascript
+  ```javascript
 
-const numeros = [1, 2, 3];
-const copia = [...numeros];
+  const numeros = [1, 2, 3];
+  const copia = [...numeros];
 
-console.log(copia); // [1, 2, 3]
-```
-```javascript
-const language = { name: "JavaScript" };
-const copialanguage = { ...language };
-```
+  console.log(copia); // [1, 2, 3]
+  ```
+  ```javascript
+  const language = { name: "JavaScript" };
+  const copialanguage = { ...language };
+  ```
 - Es importante notar que solo copia el primer nivel de profundidad; los objetos anidados siguen compartiendo la misma referencia en memoria
-```javascript
-const language = {
-  name: "JavaScript",
-  details: {
-    type: "interpreted",
-    typed: "dynamic"
-  }
-};
-const copy = { ...language };
+  ```javascript
+  const language = {
+    name: "JavaScript",
+    details: {
+      type: "interpreted",
+      typed: "dynamic"
+    }
+  };
+  const copy = { ...language };
 
-// Modify the copy
-copy.details.type = "compiled";
+  // Modify the copy
+  copy.details.type = "compiled";
 
-console.log(language.details.type); //  "compiled"
-```
+  console.log(language.details.type); //  "compiled"
+  ```
 tambien cambia el original. Para evitarlo, es necesario aplicar `spread` también en los niveles anidados.
-```javascript
-const language = {
-  name: "JavaScript",
-  details: {
-    type: "interpreted",
-    typed: "dynamic"
-  }
-};
-const copia = {...language, details: { ...language.details }};
+  ```javascript
+  const language = {
+    name: "JavaScript",
+    details: {
+      type: "interpreted",
+      typed: "dynamic"
+    }
+  };
+  const copia = {...language, details: { ...language.details }};
 
-copia.details.type = "compiled";
+  copia.details.type = "compiled";
 
-console.log(language.details.type); //  "interpreted"
-console.log(copia.details.type); //  "compiled"
+  console.log(language.details.type); //  "interpreted"
+  console.log(copia.details.type); //  "compiled"
 
-```
+  ```
 - Permite unir arrays o fusionar objetos, creando nuevas estructuras sin modificar las originales.
-```JavaScript
-// Arrays
-const arr1 = [1, 2];
-const arr2 = [3, 4];
+  ```JavaScript
+  // Arrays
+  const arr1 = [1, 2];
+  const arr2 = [3, 4];
 
-const nuevo = [...arr1, ...arr2];
-// [1, 2, 3, 4]
+  const nuevo = [...arr1, ...arr2];
+  // [1, 2, 3, 4]
 
-//Objetos
-const user = { name: "John" };
-const status = { online: true };
+  //Objetos
+  const user = { name: "John" };
+  const status = { online: true };
 
-const combinado = { ...user, ...status };
-// { name: "John", online: true }
-```
+  const combinado = { ...user, ...status };
+  // { name: "John", online: true }
+  ```
 - Cuando se combinan objetos mediante spread, si existen propiedades con el mismo nombre, el valor del último objeto expandido sobrescribe al anterior. Este comportamiento es relevante en fusiones de configuración o estado.
-```javaScript
-const a = { x: 1, y: 2 };
-const b = { y: 99 };
+  ```javaScript
+  const a = { x: 1, y: 2 };
+  const b = { y: 99 };
 
-const resultado = { ...a, ...b };
-// { x: 1, y: 99 }
-```
+  const resultado = { ...a, ...b };
+  // { x: 1, y: 99 }
+  ```
 - Permite añadir elementos a un array sin modificar el original, creando uno nuevo. 
 ```JavaScript
 const numeros = [2, 3];
