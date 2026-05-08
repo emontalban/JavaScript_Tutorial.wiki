@@ -183,3 +183,7 @@ Dentro de location, también puedes acceder al protocolo:
 que es esta caso te devuevlve el protocolo
 - http:
 - https:
+
+
+|  [⬅️Introducción al DOM](Elementos-del-DOM)| [Formas de acceder a elementos➡️](Formas-de-acceder-al-elemento) |
+|------------------|------------------|
