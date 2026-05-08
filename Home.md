@@ -67,7 +67,12 @@ Tiempo, promesas, ejecución diferida:
 
 9. Entorno / interacción con el navegador    
 
-- 🌐 [DOM](Elementos-del-DOM)
+- 🌐 [Introducción al DOM](Elementos-del-DOM)
+- 🧭 [Cómo usar el DOM](Como-usar-el-DOM)
+- 🎯 [Formas de acceder a elementos](Formas-de-acceder-al-elemento)
+- 🛠️ [Manipular el DOM](Manipular-el-Dom)
+- 🪟 [Window vs Document](Windows-Vs-Document)
+- ⚡ [Chrome Command Line vs Vanilla JavaScript](Chrome-command-line-VS-vanilla-Javascript)
 <hr>
 
 10. Librerias
