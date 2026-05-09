@@ -245,7 +245,7 @@ Cuenta cuántas veces se ejecuta algo. Cada vez que se llama, incrementa el cont
 
 * Un evento se dispara demasiadas veces
 * Una función entra en un ciclo inesperado
-* Se necesita rastrear frecuencia de ejecución
+* Se necesita rastrear frecuencia de ejecución  
 Ejemplo
 ```js
 console.count('click');
@@ -400,7 +400,7 @@ Es decir:
 * Detectar llamadas inesperadas
 * Investigar errores complejos
 
-Muy útil cuando una función se ejecuta pero no está claro quién la llamó.
+Muy útil cuando una función se ejecuta pero no está claro quién la llamó.  
 Ejemplo
 
 ```js
