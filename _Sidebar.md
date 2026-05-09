@@ -30,6 +30,8 @@
 - [Debugger](Debugger)
 - [Manejo de errores](Manejo-de-errores)
 - [Modulos](Modulos)
+- [Metodos de Console](Metodos-de-console)
 
-|  [⬅️Async y Await](Async-Await)| [Cómo usar el DOM ➡️](Como-usar-el-DOM) |
-|------------------|------------------|
+
+
+

@@ -88,6 +88,10 @@ Tiempo, promesas, ejecución diferida:
 
 - 📦 [Módulos](Modulos)
 
+13. Métodos de `Console`
+
+- 🖱️ [Metodos de Console](Metodos-de-console)
+
 
 
 
