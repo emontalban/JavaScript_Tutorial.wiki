@@ -47,7 +47,7 @@ Puede mostrar:
 
 
 
-`console.log()` no modifica el programa. Solo muestra información para el desarrollador.
+`console.log()` no modifica el programa. Solo muestra información para el desarrollador.  
 Ejemplo
 
 ```js
@@ -101,9 +101,10 @@ if (edad < 0) {
 
 Salida en consola
 
-<span style="background: #de818166; opacity:"> ⛔ Edad inválida </span>
 
-
+```diff
+- ⛔ Edad inválida
+```
 # 3. `console.warn()`
 
 Muestra advertencias en la consola. Normalmente aparece en color amarillo.
@@ -120,6 +121,7 @@ Muestra advertencias en la consola. Normalmente aparece en color amarillo.
 
 * Un error indica que algo falló.
 * Una advertencia indica que algo podría causar problemas.  
+
 Ejemplo
 ```js
 const bateria = 15;
@@ -129,7 +131,9 @@ if (bateria < 20) {
 }
 ```
 Salida en consola  
-<span style="background: #e4d06b66; opacity:">⚠️ Batería baja</span>   
+```yaml
+⚠️ Batería baja
+```
 
 # 4. `console.table()`
 
